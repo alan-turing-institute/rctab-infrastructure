@@ -1230,13 +1230,13 @@ files = [
 
 [[package]]
 name = "pulumi"
-version = "3.278.0"
+version = "3.280.0"
 description = "Pulumi's Python SDK"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "pulumi-3.278.0-py3-none-any.whl", hash = "sha256:e2622217b4783a877121118222d2ffc3791bbcb683a2614f16406c73f8a2b9e0"},
+    {file = "pulumi-3.280.0-py3-none-any.whl", hash = "sha256:8f4378da630b04b6635cd1bd40086e63188b06c4a2a69cfcf61074e822526971"},
 ]
 
 [package.dependencies]
